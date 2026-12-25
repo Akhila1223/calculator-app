@@ -6,10 +6,22 @@ export default function Calculator() {
   const [result, setResult] = useState("");
 
   const buttons = [
-    "7", "8", "9", "+",
-    "4", "5", "6", "-",
-    "1", "2", "3", "*",
-    "C", "0", "=", "/"
+    "7",
+    "8",
+    "9",
+    "+",
+    "4",
+    "5",
+    "6",
+    "-",
+    "1",
+    "2",
+    "3",
+    "*",
+    "C",
+    "0",
+    "=",
+    "/",
   ];
 
   function handleClick(value) {
@@ -27,6 +39,7 @@ export default function Calculator() {
           throw new Error("Invalid expression");
         }
 
+        // eslint-disable-next-line no-eval
         const answer = eval(expression);
         setResult(String(answer));
       } catch (err) {
@@ -41,20 +54,13 @@ export default function Calculator() {
     <div className="calculator">
       <h1>React Calculator</h1>
 
-      <input
-        type="text"
-        value={expression}
-        readOnly
-      />
+      <input type="text" value={expression} readOnly />
 
       <div className="result">{result}</div>
 
       <div className="calculator-buttons">
         {buttons.map((button) => (
-          <button
-            key={button}
-            onClick={() => handleClick(button)}
-          >
+          <button key={button} onClick={() => handleClick(button)}>
             {button}
           </button>
         ))}
