@@ -1,0 +1,42 @@
+.calculator {
+  text-align: center;
+  margin: 30px auto;
+}
+
+.calculator h1 {
+  margin-bottom: 35px;
+}
+
+.calculator input {
+  width: 230px;
+  height: 25px;
+  font-size: 18px;
+}
+
+.result {
+  color: gray;
+  font-size: 24px;
+  min-height: 30px;
+  margin: 15px 0;
+}
+
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 75px);
+  gap: 18px;
+  justify-content: center;
+}
+
+.calculator-buttons button {
+  width: 75px;
+  height: 75px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color: #efefef;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.calculator-buttons button:hover {
+  background-color: #ddd;
+}
